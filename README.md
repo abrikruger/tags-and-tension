@@ -49,7 +49,7 @@ Sections: `mirror`, `map`, `timing`, `staged`, `replication`, `sensitivity`, `sa
 | `shared_reading_model.py` | Earlier version: experience-dependent reading with a shared signal-to-fate model |
 | `study1_matched.py` | Study 1: what a single cell remembers, and for how long |
 | `figures/` | Main result figures |
-| `Beyond the Tags.pdf` | Full report, including the pre-registered design and the lab notebook (versions 1–13) |
+| `Beyond the Tags.pdf` | Full report, including the original design, written before any simulation, and the lab notebook (versions 1–13) |
 
 ## Notes
 
